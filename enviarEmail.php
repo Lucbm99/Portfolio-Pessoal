@@ -6,7 +6,7 @@
 		$mensagem=addslashes($_POST['mensagem']);
 
 
-		$para="contato@lucasbmarchiori.com.br";
+		$para="lucas.baradel.marchiori@hotmail.com";
 		$assunto="Contato - Site Portfolio";
 		$corpo = "Nome = $nome \n"; 
 		$corpo .= "Email = $email \n";
