@@ -58,7 +58,7 @@ E, ao clicar no arquivo index.html, o arquivo abrirá no seu navegador, com o si
 
 🚧  Finalizado 🚧
 
-📦 Link de acesso: https://www.lucasbmarchiori.com.br 📦
+📦 Link de acesso: https://portfolio-pessoal-rust-tau.vercel.app/ 📦
 
 ## 🛠️ Feito com
 * [Bootstrap](https://getbootstrap.com/) - Framework de estilos utilizado.
